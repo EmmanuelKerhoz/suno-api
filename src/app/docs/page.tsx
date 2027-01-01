@@ -5,6 +5,14 @@ import Section from '../components/Section';
 import Markdown from 'react-markdown';
 
 
+import { shareMetadata } from "../share";
+
+export const metadata = shareMetadata(
+  "/docs",
+  "API reference | Suno API (unofficial)",
+  "Reference documentation for the unofficial open-source Suno API project.",
+);
+
 export default function Docs() {
     return (
         <>

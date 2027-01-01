@@ -2,6 +2,14 @@ import Section from "./components/Section";
 import Markdown from 'react-markdown';
 
 
+import { shareMetadata } from "./share";
+
+export const metadata = shareMetadata(
+  "/",
+  "Suno API | Unofficial open-source project",
+  "Overview of the community project and its documentation.",
+);
+
 export default function Home() {
 
   const markdown = `
